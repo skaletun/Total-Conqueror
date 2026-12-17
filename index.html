@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#09131c">
+  <title>Total Conqueror — стратегия для Windows и Android</title>
+  <meta name="description" content="Постройте цитадель, поведите войска в бой и объединитесь с друзьями в легион. Кадры игры и загрузка Total Conqueror для Windows и Android.">
+  <meta property="og:title" content="Total Conqueror">
+  <meta property="og:description" content="От первого поселения до войн легионов. Стратегия для Windows и Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skaletun.github.io/Total-Conqueror/">
+  <meta property="og:image" content="https://skaletun.github.io/Total-Conqueror/media/ui-scene-war.webp">
+  <link rel="icon" href="media/icon.png">
+  <link rel="preload" href="media/ui-scene-war.webp" as="image">
+  <link rel="preload" href="media/AeliaInsignia.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M3 16v5h18v-5"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M8 4l8 8-8 8"/></symbol>
+    <symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4l9-1.3V11H1zm11-1.6L23 1v10H12zM1 13h9v8.3L1 20zm11 0h11v10l-11-1.4z"/></symbol>
+    <symbol id="apk" viewBox="0 0 24 24"><path d="m5 4 3 5m11-5-3 5"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M.6 18a11.4 11.4 0 0 1 22.8 0ZM6 14a1.2 1.2 0 1 0 2.4 0A1.2 1.2 0 1 0 6 14m9.6 0a1.2 1.2 0 1 0 2.4 0 1.2 1.2 0 1 0-2.4 0"/></symbol>
+  </svg>
+  <header id="top">
+    <nav class="wrap" aria-label="Навигация">
+      <a class="brand" href="#top"><img src="media/icon.png" width="48" height="48" alt="">Total Conqueror</a>
+      <div class="links"><a href="#world">Об игре</a><a href="#gallery">Галерея</a><a href="#download">Скачать</a></div>
+      <button id="music" hidden aria-label="Музыка игры" aria-pressed="false" title="Лирра · Первые паруса"><span><i></i><i></i><i></i><i></i><i></i></span></button>
+      <audio preload="none" src="media/city.ogg" loop></audio>
+    </nav>
+    <div class="wrap intro">
+      <div class="title">
+        <h1><span>Total</span>Conqueror</h1>
+        <div class="rule" aria-hidden="true"><i></i></div>
+        <p>Возведите цитадель на берегу Элии.<br>Ведите свой легион за шесть морей.</p>
+        <a class="gold" href="#download"><svg><use href="#down"/></svg>Скачать игру</a>
+        <div class="systems"><svg><use href="#win"/></svg>Windows <b></b> <svg><use href="#apk"/></svg>Android</div>
+      </div>
+    </div>
+    <a class="more" href="#world" aria-label="Об игре"><svg><use href="#next"/></svg></a>
+  </header>
+  <main>
+    <section class="wrap" id="world">
+      <div class="eyebrow">Мир Элии</div>
+      <h2>От поселения до империи</h2>
+      <div class="pillars">
+        <article><img src="media/build.svg" alt=""><h3>Город</h3><p>Разбейте виноградники, проложите дороги и прикройте ворота башнями. Расстановка решает, сколько продержатся стены.</p></article>
+        <article><img src="media/battle.svg" alt=""><h3>Кампания</h3><p>Шесть глав и 60 миссий. Ведите караван через засаду, удерживайте рубеж и выбирайте, когда бросить в бой резерв.</p></article>
+        <article><img src="media/world.svg" alt=""><h3>Легионы</h3><p>Объединитесь с другими игроками. Захватывайте провинции и защищайте пути снабжения от вражеских набегов.</p></article>
+      </div>
+    </section>
+    <section id="gallery" class="wrap" aria-labelledby="galleryTitle">
+      <div class="eyebrow">Галерея</div>
+      <h2 id="galleryTitle">Кадры из игры</h2>
+      <figure>
+        <a id="open" href="media/citadel.webp" aria-label="Открыть кадр целиком">
+          <img id="frame" src="media/citadel.webp" alt="Цитадель с бирюзовыми крышами внутри крепостной стены" width="1920" height="1080" loading="lazy">
+          <svg class="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+        </a>
+        <figcaption><button class="prev" aria-label="Предыдущий кадр"><svg><use href="#next"/></svg></button><div aria-live="polite"><small>01 / 05</small><span>Сердце столицы</span></div><button class="next" aria-label="Следующий кадр"><svg><use href="#next"/></svg></button></figcaption>
+      </figure>
+      <div class="thumbs">
+        <a href="media/citadel.webp" aria-current="true" data-caption="Сердце столицы"><img src="media/citadel.webp" alt="Цитадель с бирюзовыми крышами внутри крепостной стены" loading="lazy"></a>
+        <a href="media/haven.webp" data-caption="Первое поселение"><img src="media/haven.webp" alt="Поселение с фермой, казармой и площадью" loading="lazy"></a>
+        <a href="media/siege40.webp" data-caption="Штурм цитадели"><img src="media/siege40.webp" alt="Легион и тараны атакуют вражеский город" loading="lazy"></a>
+        <a href="media/bastion.webp" data-caption="Два рубежа обороны"><img src="media/bastion.webp" alt="Два кольца крепостных стен с дозорными башнями" loading="lazy"></a>
+        <a href="media/night.webp" data-caption="Ночная стража"><img src="media/night.webp" alt="Огни города после заката" loading="lazy"></a>
+      </div>
+    </section>
+    <section id="download">
+      <div class="wrap">
+        <div class="eyebrow">Версия 1.0.0</div>
+        <h2>Скачать игру</h2>
+        <p>Выберите устройство. Для игры нужен интернет.</p>
+        <div class="files">
+          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.0/Total-Conqueror-1.0.0-Windows-x64-Setup.exe"><svg><use href="#win"/></svg><span>Windows x64<small>Установщик EXE · 96,8 МБ</small></span><svg><use href="#down"/></svg></a>
+          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.0/Total-Conqueror-1.0.0-Android.apk"><svg><use href="#apk"/></svg><span>Android<small>Файл APK · 123,8 МБ</small></span><svg><use href="#down"/></svg></a>
+        </div>
+        <details><summary>Как установить игру?</summary>
+          <p><strong>Windows 10 и 11, x64.</strong> Запустите установщик, выберите папку и откройте Total Conqueror из меню «Пуск». Игра проверяет обновления при запуске.</p>
+          <p><strong>Android, ARM64 или x86-64.</strong> Откройте скачанный APK и подтвердите установку. Сохраняйте установленную версию при обновлении.</p>
+          <p>Чтобы играть на двух устройствах, привяжите город к аккаунту в настройках. Войдите в тот же аккаунт на другом устройстве.</p>
+          <a href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.0">Файлы выпуска и контрольные суммы SHA-256 ↗</a>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#top"><img src="media/icon.png" width="40" height="40" alt="">Total Conqueror</a><a href="https://github.com/skaletun/Total-Conqueror/releases">Все версии ↗</a></footer>
+  <dialog aria-label="Кадры из игры"><button class="close" aria-label="Закрыть">×</button><button class="prev" aria-label="Предыдущий кадр"><svg><use href="#next"/></svg></button><img alt=""><button class="next" aria-label="Следующий кадр"><svg><use href="#next"/></svg></button></dialog>
+</body>
+</html>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64">
+<g fill="none" stroke="#f0d7a0" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+<g id="blade"><path fill="#f0d7a0" stroke-width="1" d="M9 10L20 13L46 43L41 47L13 20Z"/><path d="M35 50L50 35M43 44L54 55M51 56L56 51"/></g><g transform="translate(64 0) scale(-1 1)"><path d="M9 10L20 13L46 43L41 47L13 20Z M35 50L50 35M43 44L54 55M51 56L56 51"/></g><path fill="#f0d7a0" stroke-width="1" d="M32 3L36 10L32 17L28 10Z M32 47L35 53L32 59L29 53Z"/>
+</g></svg>
