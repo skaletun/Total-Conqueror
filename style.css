@@ -45,6 +45,23 @@ h1 span{display:block;font:normal .5em Aelia,serif;letter-spacing:.46em;padding-
 .systems b{background:#ffedc351;width:1px;height:14px;margin:0 8px}
 .more{position:absolute;bottom:32px;left:calc(50% - 22px);width:44px;text-align:center;transform:rotate(90deg);color:var(--gold)}
 main{text-align:center;background:radial-gradient(ellipse at 50% 35%,#162937,transparent 70%)}
+#defense{isolation:isolate;position:relative;overflow:hidden;text-align:left;background:#0d202e;border-block:1px solid var(--rule);margin-top:42px}
+#defense img{position:absolute;inset:0 0 0 auto;width:58%;height:100%;object-fit:cover;z-index:-2}
+#defense:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d202e 42%,transparent 66%);z-index:-1}
+#defense>div{width:50%;padding:clamp(28px,4vw,62px)}
+#defense .eyebrow{margin-left:0;max-width:235px}
+#defense .eyebrow:before{display:none}
+#defense h2{font-size:clamp(32px,3.8vw,52px);text-wrap:balance}
+#defense p{margin:18px 0;color:#d4dfe3}
+#defense a{color:var(--gold);text-underline-offset:5px}
+#defense a:hover{text-decoration:underline}
+@media(max-width:850px){
+ #defense{margin-top:24px}
+ #defense img{position:static;width:100%;height:auto;display:block;mask-image:linear-gradient(#000 75%,transparent)}
+ #defense:before{display:none}
+ #defense>div{width:auto;padding:0 6% 26px}
+ #defense p{font-size:16px}
+}
 #world,#gallery{padding:80px 0 88px}
 #world{border-bottom:1px solid var(--rule)}
 .eyebrow{max-width:310px;margin:0 auto 17px;font:16px Aelia,serif;text-transform:uppercase;letter-spacing:3.2px}
