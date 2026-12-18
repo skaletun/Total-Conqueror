@@ -1,5 +1,7 @@
 # Total Conqueror
 
+<img src="media/icon.png" width="96" height="96" alt="Командир Элии, иконка Total Conqueror">
+
 [Сайт игры](https://skaletun.github.io/Total-Conqueror/) · [Скачать игру для Windows и Android](https://github.com/skaletun/Total-Conqueror/releases/latest)
 
 Онлайн-стратегия о строительстве города, осадах и войнах легионов. В кампании шесть глав и 60 миссий.
