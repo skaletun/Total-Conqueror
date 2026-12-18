@@ -4,11 +4,13 @@
 
 Онлайн-стратегия о строительстве города, осадах и войнах легионов. В кампании шесть глав и 60 миссий.
 
-## [Версия 1.0.4 · Город крупным планом](https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.4)
+## [Версия 1.0.5 · Крепостные стены](https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.5)
 
-Обновлены здания, войска, герои, жители и окружение. [Сравните два уровня цитадели](https://skaletun.github.io/Total-Conqueror/#levels) с одного ракурса и посмотрите [кадры из игры](https://skaletun.github.io/Total-Conqueror/#gallery).
+[Рассмотрите все 12 уровней стен](https://skaletun.github.io/Total-Conqueror/#walls) и [сравните два уровня цитадели](https://skaletun.github.io/Total-Conqueror/#citadel).
 
-![Столица Элии в версии 1.0.4](media/citadel.webp)
+Стены смыкаются на углах. Проломите оборону тараном и отправьте в бой конницу. У каждого из 16 типов войск своя скорость. В городе можно нанять ещё четырёх строителей за золото и влияние.
+
+![Внутренний рубеж обороны Элии в версии 1.0.5](media/ramparts.webp)
 
 ## Установка
 

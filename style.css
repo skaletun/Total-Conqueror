@@ -91,7 +91,30 @@ dialog .close{top:12px;font:30px Arial}
 .systems a{color:var(--gold);text-underline-offset:4px}
 .systems a:hover{text-decoration:underline}
 #levels{padding:80px 0 0;max-width:1080px}
-#slideHint{color:#c0cbd2;margin:16px auto 34px;text-wrap:balance}
+.build-switch{display:inline-flex;justify-content:center;gap:4px;padding:4px;border:1px solid #dcb77169;background:#060f198c;margin:24px 0 16px}
+.build-switch button{font:18px Aelia,Georgia,serif;color:#d1d8dd;padding:10px 24px;min-height:44px}
+.build-switch button[aria-pressed=true]{color:#24180b;background:linear-gradient(170deg,#ffdfa5,#cf9b51);box-shadow:inset 0 0 0 1px #ffefc776}
+.build-switch button[aria-pressed=false]:hover{color:var(--gold);background:#d195551a}
+.level-intro,.labor{color:#c0cbd2;margin:0 auto 28px;text-wrap:balance;max-width:740px}
+.labor{margin:28px auto 0}
+.masonry{position:relative;box-shadow:0 20px 46px #0005;border:1px solid #ddbd8077}
+.masonry img{display:block;width:100%;height:auto}
+.rank-bar{display:flex;align-items:center;justify-content:center;gap:24px;position:absolute;inset:auto 0 0;background:linear-gradient(transparent,#070f19f2 89%);padding:56px 6% 20px;color:var(--gold)}
+.rank-bar label{font:20px Aelia,serif;flex:none;min-width:126px;white-space:nowrap;pointer-events:none}
+.rank-bar button{display:grid;place-items:center;flex:none;width:46px;height:46px;color:var(--gold);background:#061523d4;border:1px solid #edcd8b75;border-radius:50%}
+.rank-bar button:disabled{opacity:.42;cursor:default}
+.rank-bar button:hover:enabled{color:var(--ivory);background:#855f2d}
+.rank-bar input{--progress:100%;appearance:none;cursor:pointer;background:linear-gradient(90deg,#fbd68b var(--progress),#5a626b var(--progress)) center / 100% 4px no-repeat;width:100%;min-width:0;height:44px;min-height:44px;touch-action:pan-y}
+.rank-bar input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.rank-bar input::-webkit-slider-thumb{appearance:none;transform:rotate(45deg);width:19px;height:19px;background:#ffe4a3;border:3px double #6f451d;box-shadow:0 0 8px #000a}
+.rank-bar input::-moz-range-thumb{transform:rotate(45deg);width:16px;height:16px;border-radius:0;background:#ffe4a3;border:3px double #6f451d}
+@media(max-width:670px){
+ .rank-bar{position:relative;inset:auto;padding:6px;gap:10px;background:#09131c}
+ .rank-bar button{width:44px;height:44px}
+ .rank-bar label{font-size:14px;min-width:90px}
+ .build-switch button{padding-inline:19px;font-size:16px}
+ .labor,.level-intro{font-size:15px}
+}
 .compare{--split:48%;position:relative;isolation:isolate;box-shadow:0 20px 46px #0005;overflow:hidden;background:#07101b}
 .compare img{display:block;width:100%;height:auto;user-select:none}
 .compare .early{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--split)) 0 0)}

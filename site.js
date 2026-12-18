@@ -83,3 +83,44 @@ function compareLevels() {
 }
 divider.addEventListener('input', compareLevels)
 compareLevels()
+
+
+const tabs = document.querySelectorAll('.build-switch button')
+function chooseBuilding(id) {
+  tabs.forEach(tab => {
+    const section = document.getElementById(tab.getAttribute('aria-controls'))
+    tab.setAttribute('aria-pressed', String(section.id === id))
+    section.hidden = section.id !== id
+  })
+}
+tabs.forEach(tab => tab.onclick = () => chooseBuilding(tab.getAttribute('aria-controls')))
+function followBuildingLink() {
+  const id = location.hash.slice(1)
+  if (id === 'citadel' || id === 'walls') {
+    chooseBuilding(id)
+    document.querySelector('#levels').scrollIntoView()
+  }
+}
+window.addEventListener('hashchange', followBuildingLink)
+followBuildingLink()
+
+const rank = document.querySelector('#wall-rank')
+const wall = document.querySelector('#wall-frame')
+const lower = document.querySelector('.rank-bar .prev')
+const higher = document.querySelector('.rank-bar .next')
+function selectRank(value) {
+  rank.value = value
+  const n = Number(rank.value)
+  lower.disabled = n === 1
+  higher.disabled = n === 12
+  rank.style.setProperty('--progress', (n - 1) / 11 * 100 + '%')
+  rank.setAttribute('aria-valuetext', 'Уровень ' + n + ' из 12')
+  document.querySelector('.rank-bar output').value = n
+  wall.alt = 'Угловая стена, уровень ' + n
+  const path = 'media/wall-' + n + '.webp'
+  if (wall.getAttribute('src') !== path) wall.src = path
+}
+rank.oninput = () => selectRank(rank.value)
+lower.onclick = () => selectRank(Number(rank.value) - 1)
+higher.onclick = () => selectRank(Number(rank.value) + 1)
+selectRank(rank.value)
