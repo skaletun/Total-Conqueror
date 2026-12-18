@@ -1,3 +1,30 @@
+// iPadOS Safari can request the desktop site and report MacIntel.
+function isAppleMobile({ userAgent, platform, maxTouchPoints }) {
+  if (/Android|Windows|CrOS/i.test(userAgent)) return false
+  if (/iPhone|iPad|iPod/i.test(userAgent) || /^iPhone|^iPad|^iPod/.test(platform)) return true
+  return platform === 'MacIntel' && /Macintosh/.test(userAgent) && maxTouchPoints > 1
+}
+
+if (isAppleMobile(navigator)) {
+  const url = 'https://total-conqueror-ios.workertink-directory.workers.dev/'
+  const launch = document.querySelector('.title .gold')
+  launch.href = url
+  launch.innerHTML = '<svg aria-hidden="true"><use href="#play"/></svg>Играть'
+  const version = document.querySelector('.systems')
+  version.replaceChildren(version.querySelector('a'), document.createElement('b'), 'iOS')
+  document.title = 'Total Conqueror — играть на iOS'
+  document.querySelector('.links a[href="#download"]').textContent = 'Установка'
+  document.querySelector('#download h2').textContent = 'Играть на iOS'
+  const ios = document.createElement('a')
+  ios.className = 'gold'
+  ios.href = url
+  ios.innerHTML = '<svg aria-hidden="true"><use href="#play"/></svg><span>Играть<small>iPhone и iPad</small></span><svg aria-hidden="true"><use href="#next"/></svg>'
+  document.querySelector('.files').prepend(ios)
+  const tip = document.createElement('p')
+  tip.textContent = 'На iPhone и iPad откройте игру в Safari. Чтобы запускать её с экрана «Домой», нажмите «Поделиться» и выберите «На экран Домой».'
+  document.querySelector('#download details summary').after(tip)
+}
+
 const gallery = document.querySelector('#gallery')
 const thumbs = Array.from(gallery.querySelectorAll('.thumbs a'))
 const openFrame = gallery.querySelector('#open')
@@ -117,7 +144,7 @@ function selectRank(value) {
   rank.setAttribute('aria-valuetext', 'Уровень ' + n + ' из 12')
   document.querySelector('.rank-bar output').value = n
   wall.alt = 'Угловая стена, уровень ' + n
-  const path = 'media/wall-' + n + '.webp'
+  const path = 'media/wall-' + n + '.webp?v=106'
   if (wall.getAttribute('src') !== path) wall.src = path
 }
 rank.oninput = () => selectRank(rank.value)
