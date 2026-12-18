@@ -14,8 +14,9 @@
   <link rel="icon" href="media/icon.png">
   <link rel="preload" href="media/ui-scene-war.webp" as="image">
   <link rel="preload" href="media/AeliaInsignia.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="site.js"></script>
+  <link rel="preload" href="media/AeliaText.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css?v=104">
+  <script defer src="site.js?v=104"></script>
 </head>
 <body>
   <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -37,7 +38,7 @@
         <div class="rule" aria-hidden="true"><i></i></div>
         <p>Возведите цитадель на берегу Элии.<br>Ведите свой легион за шесть морей.</p>
         <a class="gold" href="#download"><svg><use href="#down"/></svg>Скачать игру</a>
-        <div class="systems"><svg><use href="#win"/></svg>Windows <b></b> <svg><use href="#apk"/></svg>Android</div>
+        <div class="systems"><a href="#levels">Версия 1.0.4</a> <b></b> <svg><use href="#win"/></svg>Windows <b></b> <svg><use href="#apk"/></svg>Android</div>
       </div>
     </div>
     <a class="more" href="#world" aria-label="Об игре"><svg><use href="#next"/></svg></a>
@@ -52,38 +53,52 @@
         <article><img src="media/world.svg" alt=""><h3>Легионы</h3><p>Объединитесь с другими игроками. Захватывайте провинции и защищайте пути снабжения от вражеских набегов.</p></article>
       </div>
     </section>
+    <section id="levels" class="wrap" aria-labelledby="growth">
+      <div class="eyebrow">Версия 1.0.4</div>
+      <h2 id="growth">Как растёт цитадель</h2>
+      <p id="slideHint">Сдвиньте разделитель, чтобы сравнить первый и двенадцатый уровни.</p>
+      <div class="compare">
+        <img src="media/keep-12.webp" width="1920" height="1061" alt="Уровень 12. Золотой фронтон, красные знамёна и надстройки на башнях" loading="lazy">
+        <img class="early" src="media/keep-1.webp" width="1920" height="1061" alt="Уровень 1. Каменная цитадель с открытыми террасами" loading="lazy">
+        <div class="tags" aria-hidden="true"><span>Уровень 1</span><span>Уровень 12</span></div>
+        <input id="divider" type="range" min="0" max="100" value="48" aria-label="Доля изображения первого уровня" aria-describedby="slideHint">
+        <span class="knob" aria-hidden="true"><svg><use href="#next"/></svg><svg><use href="#next"/></svg></span>
+      </div>
+    </section>
     <section id="gallery" class="wrap" aria-labelledby="galleryTitle">
       <div class="eyebrow">Галерея</div>
       <h2 id="galleryTitle">Кадры из игры</h2>
       <figure>
-        <a id="open" href="media/citadel.webp" aria-label="Открыть кадр целиком">
-          <img id="frame" src="media/citadel.webp" alt="Цитадель с бирюзовыми крышами внутри крепостной стены" width="1920" height="1080" loading="lazy">
+        <a id="open" href="media/citadel.webp?v=104" aria-label="Открыть кадр целиком">
+          <img id="frame" src="media/citadel.webp?v=104" alt="Цитадель, храм и дворец за городской стеной" width="1920" height="1061" loading="lazy">
           <svg class="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
         </a>
-        <figcaption><button class="prev" aria-label="Предыдущий кадр"><svg><use href="#next"/></svg></button><div aria-live="polite"><small>01 / 05</small><span>Сердце столицы</span></div><button class="next" aria-label="Следующий кадр"><svg><use href="#next"/></svg></button></figcaption>
+        <figcaption><button class="prev" aria-label="Предыдущий кадр"><svg><use href="#next"/></svg></button><div aria-live="polite"><small>01 / 07</small><span>Сердце столицы</span></div><button class="next" aria-label="Следующий кадр"><svg><use href="#next"/></svg></button></figcaption>
       </figure>
       <div class="thumbs">
-        <a href="media/citadel.webp" aria-current="true" data-caption="Сердце столицы"><img src="media/citadel.webp" alt="Цитадель с бирюзовыми крышами внутри крепостной стены" loading="lazy"></a>
-        <a href="media/haven.webp" data-caption="Первое поселение"><img src="media/haven.webp" alt="Поселение с фермой, казармой и площадью" loading="lazy"></a>
-        <a href="media/siege40.webp" data-caption="Штурм цитадели"><img src="media/siege40.webp" alt="Легион и тараны атакуют вражеский город" loading="lazy"></a>
-        <a href="media/bastion.webp" data-caption="Два рубежа обороны"><img src="media/bastion.webp" alt="Два кольца крепостных стен с дозорными башнями" loading="lazy"></a>
-        <a href="media/night.webp" data-caption="Ночная стража"><img src="media/night.webp" alt="Огни города после заката" loading="lazy"></a>
+        <a href="media/citadel.webp?v=104" aria-current="true" data-caption="Сердце столицы"><img src="media/citadel-preview.jpg" width="720" height="405" alt="Цитадель, храм и дворец за городской стеной" loading="lazy"></a>
+        <a href="media/haven.webp?v=104" data-caption="Первое поселение"><img src="media/haven-preview.jpg" width="720" height="405" alt="Площадь с фонтаном, амбаром и дозорной башней" loading="lazy"></a>
+        <a href="media/industry.webp?v=104" data-caption="Ремесленный квартал"><img src="media/industry-preview.jpg" width="720" height="405" alt="Лесопилки, кузница и виноградник у фонтана" loading="lazy"></a>
+        <a href="media/siege40.webp?v=104" data-caption="Штурм цитадели"><img src="media/siege40-preview.jpg" width="720" height="405" alt="Отряд пехоты и тараны у ворот вражеского города" loading="lazy"></a>
+        <a href="media/bastion.webp?v=104" data-caption="Два рубежа обороны"><img src="media/bastion-preview.jpg" width="720" height="405" alt="Два кольца крепостных стен с дозорными башнями" loading="lazy"></a>
+        <a href="media/midwinter.webp?v=104" data-caption="Зимняя столица"><img src="media/midwinter-preview.jpg" width="720" height="405" alt="Заснеженные крыши цитадели и храмов" loading="lazy"></a>
+        <a href="media/night.webp?v=104" data-caption="Ночная стража"><img src="media/night-preview.jpg" width="720" height="405" alt="Огни города после заката" loading="lazy"></a>
       </div>
     </section>
     <section id="download">
       <div class="wrap">
-        <div class="eyebrow">Версия 1.0.3</div>
+        <div class="eyebrow">Версия 1.0.4</div>
         <h2>Скачать игру</h2>
-        <p>Чтобы напасть на город другого игрока, привяжите аккаунт и откройте «В поход» → «Найти игрока · PvP». Для игры нужен интернет.</p>
+        <p>Для игры нужен интернет. Привяжите город к аккаунту, чтобы играть на ПК и телефоне.</p>
         <div class="files">
-          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.3/Total-Conqueror-1.0.3-Windows-x64-Setup.exe"><svg><use href="#win"/></svg><span>Windows x64<small>Установщик EXE · 106,1 МБ</small></span><svg><use href="#down"/></svg></a>
-          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.3/Total-Conqueror-1.0.3-Android.apk"><svg><use href="#apk"/></svg><span>Android<small>Файл APK · 134,7 МБ</small></span><svg><use href="#down"/></svg></a>
+          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.4/Total-Conqueror-1.0.4-Windows-x64-Setup.exe"><svg><use href="#win"/></svg><span>Windows x64<small>Установщик EXE · 191,8 МБ</small></span><svg><use href="#down"/></svg></a>
+          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.4/Total-Conqueror-1.0.4-Android.apk"><svg><use href="#apk"/></svg><span>Android<small>Файл APK · 233,2 МБ</small></span><svg><use href="#down"/></svg></a>
         </div>
         <details><summary>Как установить игру?</summary>
           <p><strong>Windows 10 и 11, x64.</strong> Запустите установщик, выберите папку и откройте Total Conqueror из меню «Пуск». Игра проверяет обновления при запуске.</p>
-          <p><strong>Android, ARM64 или x86-64.</strong> Откройте скачанный APK и подтвердите установку. Сохраняйте установленную версию при обновлении.</p>
-          <p>Чтобы играть на двух устройствах, привяжите город к аккаунту в настройках. Войдите в тот же аккаунт на другом устройстве.</p>
-          <a href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.3">Файлы выпуска и контрольные суммы SHA-256 ↗</a>
+          <p><strong>Android 7 и новее, ARM64 или x86-64.</strong> Откройте скачанный APK и подтвердите установку. Сохраняйте установленную версию при обновлении.</p>
+          <p>Выпуск для Windows без цифровой подписи издателя. Сверить файлы можно по контрольным суммам на GitHub.</p>
+          <a href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.4">Файлы выпуска и контрольные суммы SHA-256 ↗</a>
         </details>
       </div>
     </section>

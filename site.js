@@ -71,3 +71,15 @@ toggle.onclick = async () => {
 }
 music.onplay = () => toggle.setAttribute('aria-pressed', 'true')
 music.onpause = () => toggle.setAttribute('aria-pressed', 'false')
+
+const divider = document.querySelector('#divider')
+const comparison = divider.parentElement
+function compareLevels() {
+  const first = Number(divider.value)
+  comparison.style.setProperty('--split', first + '%')
+  comparison.classList.toggle('first', first > 82)
+  comparison.classList.toggle('last', first < 18)
+  divider.setAttribute('aria-valuetext', 'Уровень 1 — ' + first + ' %, уровень 12 — ' + (100 - first) + ' %')
+}
+divider.addEventListener('input', compareLevels)
+compareLevels()

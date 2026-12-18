@@ -1,9 +1,10 @@
+@font-face{font-family:AeliaText;src:url(media/AeliaText.ttf) format("truetype");font-display:swap}
 @font-face{font-family:Aelia;src:url(media/AeliaInsignia.ttf) format("truetype");font-display:swap}
 :root{color-scheme:dark;--gold:#e5c28a;--ink:#09131c;--rule:#ddbd803b;--ivory:#fff6e3}
 *{box-sizing:border-box}
 body,h1,h2,h3,p,figure{margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
-body{background:var(--ink);color:var(--ivory);font:17px/1.6 "Segoe UI",Arial,sans-serif}
+body{background:var(--ink);color:var(--ivory);font:17px/1.6 AeliaText,"Segoe UI",Arial,sans-serif}
 a,button{color:inherit;text-decoration:none;transition:color .2s,filter .2s,background-color .2s}
 button{border:0;background:transparent;cursor:pointer;padding:0}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #fff;outline-offset:5px}
@@ -29,14 +30,14 @@ nav,footer{min-height:91px;gap:4vw;border-bottom:1px solid var(--rule)}
 .intro{flex:1;display:grid;align-items:center;padding:56px 0 116px}
 .title{width:fit-content;max-width:100%;text-align:center}
 h1,h2,h3{font-weight:400;line-height:1.1}
-h1{text-transform:uppercase;font-family:Georgia,"Times New Roman",serif;font-size:clamp(55px,6.65vw,100px);letter-spacing:-.035em;color:#ffe7b2;filter:drop-shadow(0 3px 4px #041427);background:linear-gradient(#ffedc5 12%,#f7d99c 30%,#fff5d5 49%,#eac48b 77%,#a16c34);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+h1{text-transform:uppercase;font-family:Aelia,Georgia,serif;font-size:clamp(55px,6.65vw,100px);letter-spacing:-.035em;color:#ffe7b2;filter:drop-shadow(0 3px 4px #041427);background:linear-gradient(#ffedc5 12%,#f7d99c 30%,#fff5d5 49%,#eac48b 77%,#a16c34);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 h1 span{display:block;font:normal .5em Aelia,serif;letter-spacing:.46em;padding-left:.46em}
 .rule,.eyebrow{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold)}
 .rule{margin:22px auto 26px;width:79%}
 .rule i{width:10px;height:10px;transform:rotate(45deg);background:currentColor;box-shadow:0 0 0 4px #0e1a26,0 0 0 5px #caa36370}
 .rule:before,.rule:after,.eyebrow:before,.eyebrow:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,currentColor)}
 .rule:after,.eyebrow:after{transform:scaleX(-1)}
-.title p{font:clamp(19px,1.65vw,27px)/1.44 Georgia,serif;text-shadow:0 1px 5px #040c15;margin-bottom:32px}
+.title p{font:clamp(19px,1.65vw,27px)/1.44 AeliaText,Georgia,serif;text-shadow:0 1px 5px #040c15;margin-bottom:32px}
 .gold{background:linear-gradient(115deg,#f9dfab,#daaf6f);color:#18202a;min-height:62px;padding:0 34px;font:21px Aelia,Georgia,serif;gap:15px;justify-content:center;width:fit-content;margin-inline:auto;box-shadow:inset 0 0 0 1px #fff3cc,inset 0 0 0 4px #dfbc7d,inset 0 0 0 5px #83572575,0 7px 22px #0005}
 .gold:hover{filter:brightness(1.13);color:#000}
 .systems{justify-content:center;gap:9px;color:#cad2d8;font-size:14px;margin-top:18px}
@@ -47,7 +48,7 @@ main{text-align:center;background:radial-gradient(ellipse at 50% 35%,#162937,tra
 #world,#gallery{padding:80px 0 88px}
 #world{border-bottom:1px solid var(--rule)}
 .eyebrow{max-width:310px;margin:0 auto 17px;font:16px Aelia,serif;text-transform:uppercase;letter-spacing:3.2px}
-h2{font:normal clamp(35px,4.2vw,64px)/1.16 Georgia,serif;letter-spacing:-.03em}
+h2{font:normal clamp(35px,4.2vw,64px)/1.16 AeliaText,Georgia,serif;letter-spacing:-.03em}
 .pillars{display:grid;grid-template-columns:repeat(3,1fr);margin-top:60px}
 article{padding:0 10%}
 article+article{border-left:1px solid var(--rule)}
@@ -63,16 +64,16 @@ figure{margin:45px 0 0;position:relative;box-shadow:0 20px 46px #0005}
 figcaption{justify-content:space-between;position:absolute;inset:auto 0 0;padding:24px;gap:12px;font:24px Aelia,Georgia,serif;pointer-events:none}
 figcaption button,dialog button{pointer-events:auto;display:grid;place-items:center;flex-shrink:0;background:#08121d7a}
 .prev svg{transform:rotate(180deg)}
-figcaption small{display:block;color:var(--gold);font:14px/2 "Segoe UI",Arial,sans-serif;letter-spacing:2px}
+figcaption small{display:block;color:var(--gold);font:14px/2 AeliaText,"Segoe UI",Arial,sans-serif;letter-spacing:2px}
 .thumbs{gap:12px;margin-top:16px;position:relative}
-.thumbs a{flex:1;opacity:.63;transition:opacity .2s}
+.thumbs a{min-width:0;flex:1;opacity:.63;transition:opacity .2s}
 .thumbs a:hover,.thumbs a[aria-current]{opacity:1}
 .thumbs a[aria-current]{outline:2px solid var(--gold);outline-offset:3px}
 #download{padding:125px 0 140px;background:linear-gradient(var(--ink),#07101ba6 42%,#07111bd9 88%,var(--ink)),url(media/harbor.webp) 58% center/cover}
 #download p{margin:16px auto 28px;color:#ece9e1}
 .files{gap:22px;justify-content:center;flex-wrap:wrap}
 .files .gold{margin:0;text-align:left;min-width:315px;padding:20px 26px}
-.files small{display:block;font:14px/1.5 "Segoe UI",Arial,sans-serif;margin-top:3px}
+.files small{display:block;font:14px/1.5 AeliaText,"Segoe UI",Arial,sans-serif;margin-top:3px}
 .files svg:last-child{margin-left:auto;width:20px}
 .files svg:first-child{width:29px;height:29px}
 details{margin:31px auto 0;max-width:665px;text-align:left}
@@ -87,6 +88,26 @@ dialog img{max-width:97vw;max-height:95svh;display:block}
 dialog button{position:absolute;top:calc(50% - 23px);right:12px}
 dialog .prev{right:auto;left:12px}
 dialog .close{top:12px;font:30px Arial}
+.systems a{color:var(--gold);text-underline-offset:4px}
+.systems a:hover{text-decoration:underline}
+#levels{padding:80px 0 0;max-width:1080px}
+#slideHint{color:#c0cbd2;margin:16px auto 34px;text-wrap:balance}
+.compare{--split:48%;position:relative;isolation:isolate;box-shadow:0 20px 46px #0005;overflow:hidden;background:#07101b}
+.compare img{display:block;width:100%;height:auto;user-select:none}
+.compare .early{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.tags{position:absolute;inset:auto 0 0;display:flex;justify-content:space-between;padding:42px 24px 20px;background:linear-gradient(transparent,#040e1dd9);font:20px Aelia,serif}
+.tags span{transition:opacity .15s}
+.compare.first .tags span:last-child,.compare.last .tags span:first-child{opacity:0}
+.compare input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;appearance:none}
+.compare input::-webkit-slider-thumb{appearance:none;width:1px;height:100%}
+.compare input::-moz-range-thumb{border:0;width:1px;height:100%}
+.compare:focus-within{outline:2px solid var(--gold);outline-offset:4px}
+.knob{position:absolute;pointer-events:none;left:var(--split);top:50%;transform:translate(-50%,-50%);border:2px solid #ffe6ad;border-radius:50%;width:48px;height:48px;background:#0a192aea;color:var(--gold);display:flex;align-items:center;justify-content:center;box-shadow:0 0 14px #0008}
+.knob:before,.knob:after{content:"";position:absolute;background:#fff2c7;width:2px;height:100vh;left:calc(50% - 1px);box-shadow:0 0 4px #0009}
+.knob:before{bottom:100%}
+.knob:after{top:100%}
+.knob svg{width:18px;height:18px}
+.knob svg:first-child{transform:rotate(180deg)}
 @media(max-width:850px){
   header{min-height:max(660px,92svh);background-position:70% center}
   .wrap{width:91%}
@@ -106,7 +127,6 @@ dialog .close{top:12px;font:30px Arial}
   .brand img{width:36px;height:36px}
   #music{height:38px;width:38px}
   .intro{align-items:end;justify-items:center;padding:195px 0 80px}
-  h1{font-size:13.05vw}
   .title p{font-size:clamp(17px,4.5vw,20px)}
   .rule{margin:14px auto 20px}
   .more{bottom:14px}
@@ -116,9 +136,26 @@ dialog .close{top:12px;font:30px Arial}
   #open:after{background:none}
   figcaption{position:static;font-size:17px;padding:10px;background:var(--ink)}
   .expand{top:6px;right:6px;width:34px;height:34px;padding:7px}
-  .thumbs{gap:8px}
+  #levels{padding-top:54px}
+  #slideHint{font-size:15px;margin-bottom:24px}
+  .tags{padding:28px 12px 10px;font-size:15px}
+  .knob{width:38px;height:38px}
+  .systems{gap:6px;flex-wrap:wrap;font-size:13px}
+  .systems b{margin:0 2px}
+  .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  h1{font-size:12.9vw}
+  h2{font-size:clamp(28px,7vw,35px)}
   .files{gap:12px}
   footer{min-height:75px}
   footer .brand,footer{font-size:13px}
+}
+@media(max-width:385px){
+  nav,footer{gap:9px}
+  .brand,.links{font-size:13px}
+  .brand img{width:30px;height:30px}
+  .title p{font-size:4.42vw}
+  .files .gold{gap:10px;padding:17px}
+  .files small{font-size:13px}
+  .tags{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
