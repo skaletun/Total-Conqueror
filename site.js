@@ -15,8 +15,7 @@ if (isAppleMobile(navigator)) {
   document.title = 'Total Conqueror — играть на iOS'
   document.querySelector('.links a[href="#download"]').textContent = 'Установка'
   document.querySelector('#download h2').textContent = 'Играть на iOS'
-  const ios = document.createElement('a')
-  ios.className = 'gold'
+  const ios = document.querySelector('#ios-launch')
   ios.href = url
   ios.innerHTML = '<svg aria-hidden="true"><use href="#play"/></svg><span>Играть<small>iPhone и iPad</small></span><svg aria-hidden="true"><use href="#next"/></svg>'
   document.querySelector('.files').prepend(ios)
