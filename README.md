@@ -6,7 +6,7 @@
 
 Онлайн-стратегия о строительстве города, осадах и войнах легионов. В кампании шесть глав и 60 миссий.
 
-## [Версия 1.0.13](https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.13)
+## [Версия 1.0.14](https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.14)
 
 ## [Версия 1.0.8 · Общий чат](https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.8)
 
