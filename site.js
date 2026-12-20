@@ -151,3 +151,17 @@ rank.oninput = () => selectRank(rank.value)
 lower.onclick = () => selectRank(Number(rank.value) - 1)
 higher.onclick = () => selectRank(Number(rank.value) + 1)
 selectRank(rank.value)
+
+const stageLinks = document.querySelectorAll('.stages a')
+const frontView = document.getElementById('front-screen')
+for (const stage of stageLinks) {
+  stage.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+    event.preventDefault()
+    stageLinks.forEach(link => link.removeAttribute('aria-current'))
+    stage.setAttribute('aria-current', 'step')
+    const scene = frontView.querySelector('img')
+    scene.src = frontView.href = stage.href
+    scene.alt = stage.dataset.alt
+  })
+}

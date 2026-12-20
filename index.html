@@ -15,8 +15,8 @@
   <link rel="preload" href="media/ui-scene-war.webp" as="image">
   <link rel="preload" href="media/AeliaInsignia.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="media/AeliaText.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css?v=110">
-  <script defer src="site.js?v=108a"></script>
+  <link rel="stylesheet" href="style.css?v=115">
+  <script defer src="site.js?v=115"></script>
 </head>
 <body>
   <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -39,16 +39,38 @@
         <div class="rule" aria-hidden="true"><i></i></div>
         <p>Возведите цитадель на берегу Элии.<br>Ведите свой легион за шесть морей.</p>
         <a class="gold" href="#download"><svg><use href="#down"/></svg>Скачать игру</a>
-        <div class="systems"><a href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.14">Версия 1.0.14</a> <b></b> <svg><use href="#win"/></svg>Windows <b></b> <svg><use href="#apk"/></svg>Android</div>
+        <div class="systems"><a href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.15">Версия 1.0.15</a> <b></b> <svg><use href="#win"/></svg>Windows <b></b> <svg><use href="#apk"/></svg>Android</div>
       </div>
     </div>
-    <a class="more" href="#world" aria-label="Об игре"><svg><use href="#next"/></svg></a>
+    <a class="more" href="#front" aria-label="Что нового"><svg><use href="#next"/></svg></a>
   </header>
   <main>
+    <section class="wrap" id="front" aria-labelledby="front-title">
+      <div class="eyebrow">Версия 1.0.15</div>
+      <h2 id="front-title">Живой фронт</h2>
+      <p class="lead">Откройте журнал в городе и начните операцию в одиночку или с легионом. Полевой отряд готов к бою, даже если казармы пусты.</p>
+      <div class="operation">
+        <div class="stages" role="group" aria-label="Решения в операции">
+          <a href="media/front-scout.webp" aria-controls="front-screen" data-alt="Три места высадки у сторожевой башни">
+            <span>Разведка</span>Разбейте сторожевую башню, чтобы открыть западный обход для обоза.
+          </a>
+          <a href="media/front-convoy.webp" aria-controls="front-screen" aria-current="step" data-alt="Повозки идут через долину под прикрытием щитоносцев">
+            <span>Снабжение</span>Рискните на короткой дороге или ведите повозки в обход. Каждый доставленный груз пригодится в штурме.
+          </a>
+          <a href="media/front-gate.webp" aria-controls="front-screen" data-alt="Разведка ворот цитадели и сигнального поста перед штурмом">
+            <span>Штурм</span>Пробейте ворота или зайдите с тыла. Выберите берег для высадки и решите, когда вводить резерв.
+          </a>
+        </div>
+        <a id="front-screen" href="media/front-convoy.webp" aria-live="polite">
+          <img src="media/front-convoy.webp" width="1600" height="900" alt="Повозки идут через долину под прикрытием щитоносцев" loading="lazy">
+        </a>
+      </div>
+      <a class="notes" href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.15">Испытания полководцев, полигон и все изменения ↗</a>
+    </section>
     <section class="wrap release-chats" id="chats" aria-labelledby="chatsTitle">
       <div class="eyebrow">Версия 1.0.8</div>
       <h2 id="chatsTitle">Все чаты под рукой</h2>
-      <p>Откройте боковую кнопку в городе: общий чат сервера, чат легиона и личные сообщения теперь в одной панели. В ЛС сначала выберите друга.</p>
+      <p>Нажмите кнопку сбоку в городе, чтобы поговорить с друзьями, легионом или всем сервером.</p>
       <a href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.8">Что нового в 1.0.8 ↗</a>
     </section>
     <section class="wrap" id="defense" aria-labelledby="defenseTitle">
@@ -124,18 +146,18 @@
     </section>
     <section id="download">
       <div class="wrap">
-      <div class="eyebrow">Версия 1.0.14</div>
+      <div class="eyebrow">Версия 1.0.15</div>
       <h2>Скачать игру</h2>
         <p>Для игры нужен интернет. Привяжите город к аккаунту, чтобы играть на ПК и телефоне.</p>
         <div class="files">
-          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.14/Total-Conqueror-1.0.14-Windows-x64-Setup.exe"><svg><use href="#win"/></svg><span>Windows x64<small>Установщик EXE</small></span><svg><use href="#down"/></svg></a>
-          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.14/Total-Conqueror-1.0.14-Android.apk"><svg><use href="#apk"/></svg><span>Android<small>Файл APK</small></span><svg><use href="#down"/></svg></a>
+          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.15/Total-Conqueror-1.0.15-Windows-x64-Setup.exe"><svg><use href="#win"/></svg><span>Windows x64<small>Установщик EXE</small></span><svg><use href="#down"/></svg></a>
+          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.15/Total-Conqueror-1.0.15-Android.apk"><svg><use href="#apk"/></svg><span>Android<small>Файл APK</small></span><svg><use href="#down"/></svg></a>
         </div>
         <details><summary>Как установить игру?</summary>
           <p><strong>Windows 10 и 11, x64.</strong> Запустите установщик, выберите папку и откройте Total Conqueror из меню «Пуск». Игра проверяет обновления при запуске.</p>
           <p><strong>Android 7 и новее, ARM64 или x86-64.</strong> Откройте скачанный APK и подтвердите установку. Сохраняйте установленную версию при обновлении.</p>
           <p>Выпуск для Windows без цифровой подписи издателя. Сверить файлы можно по контрольным суммам на GitHub.</p>
-          <a href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.14">Файлы выпуска и контрольные суммы SHA-256 ↗</a>
+          <a href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.15">Файлы выпуска и контрольные суммы SHA-256 ↗</a>
         </details>
       </div>
     </section>
