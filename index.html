@@ -10,13 +10,13 @@
   <meta property="og:description" content="От первого поселения до войн легионов. Стратегия для Windows, Android и iOS.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://skaletun.github.io/Total-Conqueror/">
-  <meta property="og:image" content="https://skaletun.github.io/Total-Conqueror/media/ui-scene-war.webp">
+  <meta property="og:image" content="https://skaletun.github.io/Total-Conqueror/media/16/summer-citadel.webp">
   <link rel="icon" type="image/png" sizes="48x48" href="media/favicon.png?v=109">
-  <link rel="preload" href="media/ui-scene-war.webp" as="image">
+  <link rel="preload" href="media/16/summer-citadel.webp" as="image" imagesrcset="media/16/summer-citadel-960.webp 960w, media/16/summer-citadel.webp 1920w" imagesizes="100vw">
   <link rel="preload" href="media/AeliaInsignia.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="media/AeliaText.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css?v=115">
-  <script defer src="site.js?v=115"></script>
+  <link rel="stylesheet" href="style.css?v=116">
+  <script defer src="site.js?v=116"></script>
 </head>
 <body>
   <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -27,6 +27,7 @@
     <symbol id="apk" viewBox="0 0 24 24"><path d="m5 4 3 5m11-5-3 5"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M.6 18a11.4 11.4 0 0 1 22.8 0ZM6 14a1.2 1.2 0 1 0 2.4 0A1.2 1.2 0 1 0 6 14m9.6 0a1.2 1.2 0 1 0 2.4 0 1.2 1.2 0 1 0-2.4 0"/></symbol>
   </svg>
   <header id="top">
+    <img class="hero-scene" src="media/16/summer-citadel.webp" srcset="media/16/summer-citadel-960.webp 960w, media/16/summer-citadel.webp 1920w" sizes="100vw" width="1920" height="1061" alt="" fetchpriority="high">
     <nav class="wrap" aria-label="Навигация">
       <a class="brand" href="#top"><img src="media/icon.png?v=109" width="48" height="48" alt="">Total Conqueror</a>
       <div class="links"><a href="#world">Об игре</a><a href="#gallery">Галерея</a><a href="#download">Скачать</a></div>
@@ -37,16 +38,76 @@
       <div class="title">
         <h1><span>Total</span>Conqueror</h1>
         <div class="rule" aria-hidden="true"><i></i></div>
-        <p>Возведите цитадель на берегу Элии.<br>Ведите свой легион за шесть морей.</p>
+        <p>Возведите цитадель на берегу Элии.<br>Поведите свой легион на штурм.</p>
         <a class="gold" href="#download"><svg><use href="#down"/></svg>Скачать игру</a>
-        <div class="systems"><a href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.15">Версия 1.0.15</a> <b></b> <svg><use href="#win"/></svg>Windows <b></b> <svg><use href="#apk"/></svg>Android</div>
+        <div class="systems"><a href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.16">Версия 1.0.16</a> <b></b> <svg><use href="#win"/></svg>Windows <b></b> <svg><use href="#apk"/></svg>Android</div>
       </div>
     </div>
-    <a class="more" href="#front" aria-label="Что нового"><svg><use href="#next"/></svg></a>
+    <a class="more" href="#levels" aria-label="Что нового"><svg><use href="#next"/></svg></a>
   </header>
   <main>
+    <section id="levels" class="wrap" aria-labelledby="growth">
+      <div class="eyebrow">Версия 1.0.16</div>
+      <h2 id="growth">Врата Элии</h2>
+      <p class="lead">С каждым уровнем цитадели можно строить больше. На 21-м уровне разверните столицу на поле 89&nbsp;×&nbsp;89 клеток. Окружите форум жилыми кварталами, разбейте сады у загородных вилл.</p>
+      <div class="build-switch" role="group" aria-label="Выберите постройку">
+        <button aria-pressed="true" aria-controls="walls">Стены</button>
+        <button aria-pressed="false" aria-controls="citadel">Цитадель</button>
+      </div>
+      <div id="walls">
+        <p id="walls-hint" class="level-intro">Сдвиньте разделитель и сравните стены 15-го и 21-го уровней.</p>
+        <div class="compare">
+          <img src="media/16/max-gate.webp" srcset="media/16/max-gate-960.webp 960w, media/16/max-gate.webp 1560w" sizes="(max-width: 850px) 91vw, min(88vw, 1080px)" width="1560" height="852" loading="lazy" decoding="async" alt="Светлые стены 21-го уровня с золотыми зубцами">
+          <img class="early" src="media/16/summer-gate.webp" srcset="media/16/summer-gate-960.webp 960w, media/16/summer-gate.webp 1920w" sizes="(max-width: 850px) 91vw, min(88vw, 1080px)" width="1920" height="1061" loading="lazy" decoding="async" alt="Тёмная кладка стен 15-го уровня у главных ворот">
+          <div class="tags" aria-hidden="true"><span>Уровень 15</span><span>Уровень 21</span></div>
+          <input id="wall-divider" type="range" min="0" max="100" value="48" aria-label="Сравнить изображения" aria-describedby="walls-hint">
+          <span class="knob" aria-hidden="true"><svg><use href="#next"/></svg><svg><use href="#next"/></svg></span>
+        </div>
+      </div>
+      <div id="citadel" hidden>
+        <p id="citadel-hint" class="level-intro">Сдвиньте разделитель и посмотрите, как меняется столица зимой.</p>
+        <div class="compare">
+          <img src="media/16/winter-citadel.webp" srcset="media/16/winter-citadel-960.webp 960w, media/16/winter-citadel.webp 1920w" sizes="(max-width: 850px) 91vw, min(88vw, 1080px)" width="1920" height="1061" loading="lazy" decoding="async" alt="Цитадель 21-го уровня под снегом">
+          <img class="early" src="media/16/summer-citadel.webp" srcset="media/16/summer-citadel-960.webp 960w, media/16/summer-citadel.webp 1920w" sizes="(max-width: 850px) 91vw, min(88vw, 1080px)" width="1920" height="1061" loading="lazy" decoding="async" alt="Купола и знамёна цитадели 21-го уровня летом">
+          <div class="tags" aria-hidden="true"><span>Лето</span><span>Зима</span></div>
+          <input id="divider" type="range" min="0" max="100" value="48" aria-label="Сравнить изображения" aria-describedby="citadel-hint">
+          <span class="knob" aria-hidden="true"><svg><use href="#next"/></svg><svg><use href="#next"/></svg></span>
+        </div>
+      </div>
+      <a class="notes" href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.16">Что изменилось в штурме и обороне ↗</a>
+    </section>
+    <section class="wrap" id="world">
+      <div class="eyebrow">Мир Элии</div>
+      <h2>От поселения до империи</h2>
+      <div class="pillars">
+        <article><img src="media/build.svg" alt=""><h3>Город</h3><p>Откройте в академии 189 исследований. Развивайте оружейную, конюшни и госпиталь, чтобы усилить армию.</p></article>
+        <article><img src="media/battle.svg" alt=""><h3>Кампания</h3><p>Шесть глав и 60 миссий. Тараны открывают путь, а пехота находит бреши. Прикройте караван на выходе из города.</p></article>
+        <article><img src="media/world.svg" alt=""><h3>Легионы</h3><p>Добавляйте друзей, договаривайтесь об обороне в чате легиона и вместе захватывайте провинции.</p></article>
+      </div>
+    </section>
+    <section id="gallery" class="wrap" aria-labelledby="galleryTitle">
+      <div class="eyebrow">Галерея</div>
+      <h2 id="galleryTitle">Кадры из игры</h2>
+      <figure>
+        <a id="open" href="media/16/max-overview.webp" aria-label="Открыть кадр целиком">
+          <img id="frame" src="media/16/max-overview.webp" srcset="media/16/max-overview-960.webp 960w, media/16/max-overview.webp 1920w" sizes="(max-width: 850px) 91vw, min(88vw, 1080px)" alt="Весь остров с жилыми кварталами, форумами и цитаделью за стенами" width="1920" height="1061" loading="lazy" decoding="async">
+          <svg class="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+        </a>
+        <figcaption><button class="prev" aria-label="Предыдущий кадр"><svg><use href="#next"/></svg></button><div aria-live="polite"><small>01 / 08</small><span>Столица на 21-м уровне</span></div><button class="next" aria-label="Следующий кадр"><svg><use href="#next"/></svg></button></figcaption>
+      </figure>
+      <div class="thumbs">
+        <a href="media/16/max-overview.webp" data-small="media/16/max-overview-960.webp" data-width="1920" data-height="1061" aria-current="true" data-caption="Столица на 21-м уровне"><img src="media/16/max-overview-preview.webp" width="320" height="177" alt="Весь остров с жилыми кварталами, форумами и цитаделью за стенами" loading="lazy" decoding="async"></a>
+        <a href="media/16/max-villa.webp" data-small="media/16/max-villa-960.webp" data-width="1920" data-height="1061" data-caption="Загородные виллы"><img src="media/16/max-villa-preview.webp" width="320" height="177" alt="Виллы с красными крышами, мозаика и фонтаны у стен столицы" loading="lazy" decoding="async"></a>
+        <a href="media/16/max-gate.webp" data-small="media/16/max-gate-960.webp" data-width="1560" data-height="852" data-caption="Золотые ворота"><img src="media/16/max-gate-preview.webp" width="320" height="177" alt="Светлые стены и статуи орлов у главного въезда в город" loading="lazy" decoding="async"></a>
+        <a href="media/16/winter-overview.webp" data-small="media/16/winter-overview-960.webp" data-width="1920" data-height="1061" data-caption="Зимний остров"><img src="media/16/winter-overview-preview.webp" width="320" height="177" alt="Заснеженные кварталы за крепостными стенами у побережья" loading="lazy" decoding="async"></a>
+        <a href="media/16/summer-workshop.webp" data-small="media/16/summer-workshop-960.webp" data-width="1920" data-height="1061" data-caption="Оружейный квартал"><img src="media/16/summer-workshop-preview.webp" width="320" height="177" alt="Казармы, кузница и мастерская за тёмной городской стеной" loading="lazy" decoding="async"></a>
+        <a href="media/16/summer-harbour.webp" data-small="media/16/summer-harbour-960.webp" data-width="1920" data-height="1061" data-caption="У морского берега"><img src="media/16/summer-harbour-preview.webp" width="320" height="177" alt="Акведук и маяк над бухтой на закате" loading="lazy" decoding="async"></a>
+        <a href="media/16/winter-citadel.webp" data-small="media/16/winter-citadel-960.webp" data-width="1920" data-height="1061" data-caption="Снег на куполах"><img src="media/16/winter-citadel-preview.webp" width="320" height="177" alt="Зимний дворец в окружении заснеженных храмов и кипарисов" loading="lazy" decoding="async"></a>
+        <a href="media/16/winter-night.webp" data-small="media/16/winter-night-960.webp" data-width="1920" data-height="1061" data-caption="Ночная стража"><img src="media/16/winter-night-preview.webp" width="320" height="177" alt="Свет фонарей на площади у подножия цитадели зимним вечером" loading="lazy" decoding="async"></a>
+      </div>
+    </section>
     <section class="wrap" id="front" aria-labelledby="front-title">
-      <div class="eyebrow">Версия 1.0.15</div>
+      <div class="eyebrow">Операции</div>
       <h2 id="front-title">Живой фронт</h2>
       <p class="lead">Откройте журнал в городе и начните операцию в одиночку или с легионом. Полевой отряд готов к бою, даже если казармы пусты.</p>
       <div class="operation">
@@ -65,7 +126,7 @@
           <img src="media/front-convoy.webp" width="1600" height="900" alt="Повозки идут через долину под прикрытием щитоносцев" loading="lazy">
         </a>
       </div>
-      <a class="notes" href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.15">Испытания полководцев, полигон и все изменения ↗</a>
+      <a class="notes" href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.15">Подробнее о «Живом фронте» ↗</a>
     </section>
     <section class="wrap release-chats" id="chats" aria-labelledby="chatsTitle">
       <div class="eyebrow">Версия 1.0.8</div>
@@ -83,86 +144,25 @@
         <a href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.7">Все изменения версии ↗</a>
       </div>
     </section>
-    <section class="wrap" id="world">
-      <div class="eyebrow">Мир Элии</div>
-      <h2>От поселения до империи</h2>
-      <div class="pillars">
-        <article><img src="media/build.svg" alt=""><h3>Город</h3><p>Нашли удачную оборону? Скопируйте расстановку из профиля игрока. В план войдут только те постройки, которые у вас есть.</p></article>
-        <article><img src="media/battle.svg" alt=""><h3>Кампания</h3><p>Шесть глав и 60 миссий. Конница обгоняет пехоту, а таранам нужно прикрытие. Выберите момент для удара.</p></article>
-        <article><img src="media/world.svg" alt=""><h3>Легионы</h3><p>Добавляйте друзей, договаривайтесь об обороне в чате легиона и вместе захватывайте провинции.</p></article>
-      </div>
-    </section>
-    <section id="levels" class="wrap" aria-labelledby="growth">
-      <div class="eyebrow">Строительство</div>
-      <h2 id="growth">Укрепляйте город</h2>
-      <div class="build-switch" role="group" aria-label="Выберите постройку">
-        <button aria-pressed="true" aria-controls="walls">Стены</button>
-        <button aria-pressed="false" aria-controls="citadel">Цитадель</button>
-      </div>
-      <div id="walls">
-        <p class="level-intro">На поворотах стены смыкаются автоматически. Теперь для прорыва придётся разбить кладку или ворота.</p>
-        <div class="masonry">
-          <img id="wall-frame" src="media/wall-12.webp?v=107" width="1920" height="1061" alt="Угловая стена на двенадцатом уровне" loading="lazy">
-          <div class="rank-bar">
-            <button type="button" class="prev" aria-label="Предыдущий уровень"><svg><use href="#next"/></svg></button>
-            <label for="wall-rank">Уровень <output for="wall-rank">12</output></label>
-            <input id="wall-rank" type="range" min="1" max="12" value="12" step="1" aria-label="Уровень стены">
-            <button type="button" class="next" aria-label="Следующий уровень"><svg><use href="#next"/></svg></button>
-          </div>
-        </div>
-      </div>
-      <div id="citadel" hidden>
-      <p id="slideHint" class="level-intro">Сдвиньте разделитель, чтобы сравнить первый и двенадцатый уровни.</p>
-      <div class="compare">
-        <img src="media/keep-12.webp" width="1920" height="1061" alt="Уровень 12. Золотой фронтон, красные знамёна и надстройки на башнях" loading="lazy">
-        <img class="early" src="media/keep-1.webp" width="1920" height="1061" alt="Уровень 1. Каменная цитадель с открытыми террасами" loading="lazy">
-        <div class="tags" aria-hidden="true"><span>Уровень 1</span><span>Уровень 12</span></div>
-        <input id="divider" type="range" min="0" max="100" value="48" aria-label="Доля изображения первого уровня" aria-describedby="slideHint">
-        <span class="knob" aria-hidden="true"><svg><use href="#next"/></svg><svg><use href="#next"/></svg></span>
-      </div>
-      </div>
-      <p class="labor">Нанимайте строителей за золото и влияние. Развив цитадель, вы сможете вести до шести строек одновременно.</p>
-    </section>
-    <section id="gallery" class="wrap" aria-labelledby="galleryTitle">
-      <div class="eyebrow">Галерея</div>
-      <h2 id="galleryTitle">Кадры из игры</h2>
-      <figure>
-        <a id="open" href="media/ramparts.webp?v=107" aria-label="Открыть кадр целиком">
-          <img id="frame" src="media/ramparts.webp?v=107" alt="Золотые зубцы и угловая башня над воротами Элии" width="1920" height="1061" loading="lazy">
-          <svg class="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
-        </a>
-        <figcaption><button class="prev" aria-label="Предыдущий кадр"><svg><use href="#next"/></svg></button><div aria-live="polite"><small>01 / 08</small><span>Крепостные стены</span></div><button class="next" aria-label="Следующий кадр"><svg><use href="#next"/></svg></button></figcaption>
-      </figure>
-      <div class="thumbs">
-        <a href="media/ramparts.webp?v=107" aria-current="true" data-caption="Крепостные стены"><img src="media/ramparts-preview.jpg?v=107" width="720" height="405" alt="Золотые зубцы и угловая башня над воротами Элии" loading="lazy"></a>
-        <a href="media/citadel.webp?v=107" data-caption="Сердце столицы"><img src="media/citadel-preview.jpg" width="720" height="405" alt="Цитадель, храм и дворец за городской стеной" loading="lazy"></a>
-        <a href="media/haven.webp?v=107" data-caption="Первое поселение"><img src="media/haven-preview.jpg" width="720" height="405" alt="Площадь с фонтаном, амбаром и дозорной башней" loading="lazy"></a>
-        <a href="media/industry.webp?v=107" data-caption="Ремесленный квартал"><img src="media/industry-preview.jpg" width="720" height="405" alt="Лесопилки, кузница и виноградник у фонтана" loading="lazy"></a>
-        <a href="media/siege40.webp?v=107" data-caption="Штурм цитадели"><img src="media/siege40-preview.jpg" width="720" height="405" alt="Отряд пехоты и тараны у ворот вражеского города" loading="lazy"></a>
-        <a href="media/bastion.webp?v=107" data-caption="Два рубежа обороны"><img src="media/bastion-preview.jpg" width="720" height="405" alt="Два кольца крепостных стен с дозорными башнями" loading="lazy"></a>
-        <a href="media/midwinter.webp?v=107" data-caption="Зимняя столица"><img src="media/midwinter-preview.jpg" width="720" height="405" alt="Заснеженные крыши цитадели и храмов" loading="lazy"></a>
-        <a href="media/night.webp?v=107" data-caption="Ночная стража"><img src="media/night-preview.jpg" width="720" height="405" alt="Огни города после заката" loading="lazy"></a>
-      </div>
-    </section>
     <section id="download">
       <div class="wrap">
-      <div class="eyebrow">Версия 1.0.15</div>
+      <div class="eyebrow">Версия 1.0.16</div>
       <h2>Скачать игру</h2>
         <p>Для игры нужен интернет. Привяжите город к аккаунту, чтобы играть на ПК и телефоне.</p>
         <div class="files">
-          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.15/Total-Conqueror-1.0.15-Windows-x64-Setup.exe"><svg><use href="#win"/></svg><span>Windows x64<small>Установщик EXE</small></span><svg><use href="#down"/></svg></a>
-          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.15/Total-Conqueror-1.0.15-Android.apk"><svg><use href="#apk"/></svg><span>Android<small>Файл APK</small></span><svg><use href="#down"/></svg></a>
+          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.16/Total-Conqueror-1.0.16-Windows-x64-Setup.exe"><svg><use href="#win"/></svg><span>Windows x64<small title="341 769 418 байт">Установщик EXE · 342 МБ</small></span><svg><use href="#down"/></svg></a>
+          <a class="gold" href="https://github.com/skaletun/Total-Conqueror/releases/download/v1.0.16/Total-Conqueror-1.0.16-Android.apk"><svg><use href="#apk"/></svg><span>Android<small title="390 172 908 байт">Файл APK · 390 МБ</small></span><svg><use href="#down"/></svg></a>
         </div>
         <details><summary>Как установить игру?</summary>
           <p><strong>Windows 10 и 11, x64.</strong> Запустите установщик, выберите папку и откройте Total Conqueror из меню «Пуск». Игра проверяет обновления при запуске.</p>
           <p><strong>Android 7 и новее, ARM64 или x86-64.</strong> Откройте скачанный APK и подтвердите установку. Сохраняйте установленную версию при обновлении.</p>
           <p>Выпуск для Windows без цифровой подписи издателя. Сверить файлы можно по контрольным суммам на GitHub.</p>
-          <a href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.15">Файлы выпуска и контрольные суммы SHA-256 ↗</a>
+          <a href="https://github.com/skaletun/Total-Conqueror/releases/tag/v1.0.16">Файлы выпуска и контрольные суммы SHA-256 ↗</a>
         </details>
       </div>
     </section>
   </main>
   <footer class="wrap"><a class="brand" href="#top"><img src="media/icon.png?v=109" width="40" height="40" alt="">Total Conqueror</a><a href="https://github.com/skaletun/Total-Conqueror/releases">Все версии ↗</a></footer>
-  <dialog aria-label="Кадры из игры"><button class="close" aria-label="Закрыть">×</button><button class="prev" aria-label="Предыдущий кадр"><svg><use href="#next"/></svg></button><img alt=""><button class="next" aria-label="Следующий кадр"><svg><use href="#next"/></svg></button></dialog>
+  <dialog aria-label="Кадры из игры"><button class="close" aria-label="Закрыть">×</button><button class="prev" aria-label="Предыдущий кадр"><svg><use href="#next"/></svg></button><img alt=""><div class="viewer-caption" aria-live="polite"></div><button class="next" aria-label="Следующий кадр"><svg><use href="#next"/></svg></button></dialog>
 </body>
 </html>
